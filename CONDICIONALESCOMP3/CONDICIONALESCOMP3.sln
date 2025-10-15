@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CONDICIONALESCOMP3", "CONDICIONALESCOMP3\CONDICIONALESCOMP3.csproj", "{AB4BA9F8-7471-4BF2-AC07-60BDE97218D8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB4BA9F8-7471-4BF2-AC07-60BDE97218D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB4BA9F8-7471-4BF2-AC07-60BDE97218D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB4BA9F8-7471-4BF2-AC07-60BDE97218D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB4BA9F8-7471-4BF2-AC07-60BDE97218D8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D7ED2E62-C1DA-466B-B424-779DA7E5EC48}
+	EndGlobalSection
+EndGlobal

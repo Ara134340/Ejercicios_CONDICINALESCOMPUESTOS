@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\CONDICIONALESCOMP1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1CCC16-43EA-4611-8823-323755581844}|CONDICIONALESCOMP1\\CONDICIONALESCOMP1.csproj|c:\\users\\hp\\source\\repos\\condicionalescomp1\\condicionalescomp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1CCC16-43EA-4611-8823-323755581844}|CONDICIONALESCOMP1\\CONDICIONALESCOMP1.csproj|solutionrelative:condicionalescomp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\CONDICIONALESCOMP1\\CONDICIONALESCOMP1\\Program.cs",
+              "RelativeDocumentMoniker": "CONDICIONALESCOMP1\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\CONDICIONALESCOMP1\\CONDICIONALESCOMP1\\Program.cs",
+              "RelativeToolTip": "CONDICIONALESCOMP1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T01:32:06.435Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
